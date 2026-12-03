@@ -279,9 +279,8 @@ const V10PrivacyPolicyContent = async () => {
       </TableContainer>
 
       <P>
-        <strong>{t('section3.legalProvision.title')}</strong>
+        {t('section3.legalProvision.title')}: {t('section3.legalProvision.description')}
       </P>
-      <P>{t('section3.legalProvision.description')}</P>
 
       <P>
         {t('section3.crossBorderReport.title')}: {t('section3.crossBorderReport.description')}
