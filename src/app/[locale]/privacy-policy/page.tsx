@@ -1,8 +1,8 @@
 import { getTranslations } from 'next-intl/server';
 import { getLatestVersion } from '@/data/privacy-policy/versions';
 import AdditionalProvisions from '@/components/privacy-policy/AdditionalProvisions';
-import PreviousVersionsList from '@/components/privacy-policy/PreviousVersionsList';
-import V9PrivacyPolicyContent from '@/data/privacy-policy/content/v9';
+import RevisionHistorySelect from '@/components/privacy-policy/RevisionHistorySelect';
+import V10PrivacyPolicyContent from '@/data/privacy-policy/content/v10';
 
 const PrivacyPolicyPage = async () => {
   const t = await getTranslations('privacyPolicy');
@@ -11,9 +11,9 @@ const PrivacyPolicyPage = async () => {
   return (
     <section className="max-w-[1440px] w-full mt-[72px] lg:mt-32 mb-20 lg:mb-[240px] px-5 lg:px-[200px] mx-auto whitespace-pre-line">
       <h1 className="text-headline-sm lg:text-headline-lg mb-14 lg:mb-[120px] font-bold">{t('title')}</h1>
-      <V9PrivacyPolicyContent />
+      <V10PrivacyPolicyContent />
       <AdditionalProvisions version={latestVersion!} />
-      <PreviousVersionsList currentVersion={'v9'} />
+      <RevisionHistorySelect currentVersion={latestVersion!.version} />
     </section>
   );
 };

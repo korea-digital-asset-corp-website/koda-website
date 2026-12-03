@@ -11,11 +11,20 @@ export interface PrivacyPolicyVersion {
 
 export const privacyPolicyVersions: PrivacyPolicyVersion[] = [
   {
+    version: 'v10',
+    versionNumber: 10,
+    effectiveDate: '2026.12.03',
+    releaseDate: '2026.12.03',
+    isLatest: true,
+    changeReasonKey: 'privacyPolicy.versions.v10.changeReason',
+    titleKey: 'privacyPolicy.versions.v10.title',
+  },
+  {
     version: 'v9',
     versionNumber: 9,
     effectiveDate: '2026.05.22',
     releaseDate: '2026.05.22',
-    isLatest: true,
+    isLatest: false,
     changeReasonKey: 'privacyPolicy.versions.v9.changeReason',
     titleKey: 'privacyPolicy.versions.v9.title',
   },
@@ -126,5 +135,16 @@ export const getUpcomingVersions = () => {
 };
 
 export const getVersionByNumber = (version: string) => privacyPolicyVersions.find((v) => v.version === version);
+
+// 사용자에게는 시행일만 노출한다. 주소도 'v9' 대신 시행일(2026-05-22)을 쓴다.
+// '.'이 들어간 경로는 middleware matcher가 정적 파일로 보고 제외하므로 '-'로 바꾼다.
+export const toDateSlug = (version: PrivacyPolicyVersion) => version.effectiveDate.replace(/\./g, '-');
+
+export const getPolicyPath = (version: PrivacyPolicyVersion) =>
+  version.isLatest ? '/privacy-policy' : `/privacy-policy/${toDateSlug(version)}`;
+
+// 시행일 주소와 기존 버전 주소(/privacy-policy/v9)를 모두 받는다.
+export const getVersionBySlug = (slug: string) =>
+  privacyPolicyVersions.find((v) => toDateSlug(v) === slug) ?? getVersionByNumber(slug);
 
 export const getAllVersions = () => privacyPolicyVersions.sort((a, b) => b.versionNumber - a.versionNumber);

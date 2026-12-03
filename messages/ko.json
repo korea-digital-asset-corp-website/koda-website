@@ -326,6 +326,10 @@
   },
   "privacyPolicy": {
     "versions": {
+      "v10": {
+        "changeReason": "외국환거래법에 따른 국경 간 가상자산 이전거래 보고 관련 개인정보 제3자 제공 추가",
+        "title": "개인정보 처리방침 v10"
+      },
       "v9": {
         "changeReason": "개인정보처리의 위탁 및 국외 이전 수탁업체 변경 (CODE → VerifyVASP)",
         "title": "개인정보 처리방침 v9"
@@ -492,6 +496,15 @@
       "legalProvision": {
         "title": "② 법령에 따른 개인정보 제3자 제공현황",
         "description": "법원, 수사기관, 국세청 등 정해진 법령상 의무이행을 위하여 해당 법령에 정해진 절차와 방법에 따라 관계기관에 이용자 개인정보를 포함한 문서제출명령 또는 영장내 기재된 정보를 제공할 수 있습니다."
+      },
+      "crossBorderReport": {
+        "title": "③ 외국환거래법에 따른 국경 간 가상자산 이전거래 보고",
+        "description": "「외국환거래법」에 따라, 해외 가상자산사업자 또는 개인지갑과의 가상자산 입·출고 시 다음과 같은 개인정보를 한국은행에 제공합니다. 이 경우 고객사의 거래 상대방(개인 포함)의 정보도 함께 제공될 수 있습니다.",
+        "purpose": "국경 간 가상자산 이전거래 보고",
+        "recipient": "한국은행(외환정보집중기관)",
+        "information": "성명, 국가, 거주성, 가상자산 주소, 거래일시, 가상자산 종류·수량·거래단가·수수료",
+        "legalBasis": "외국환거래법",
+        "note": "※ 한국은행에 제공된 정보는 관계 법령에 따라 국세청, 관세청, 금융감독원, 금융정보분석원 등 관계기관에서 이용할 수 있습니다."
       }
     },
     "section4": {
@@ -671,10 +684,8 @@
       "effectiveDate": "(시행일) 이 개인정보처리방침은 {effectiveDate}일부터 적용됩니다.",
       "changeDetails": "변경 내역: {changeReason}"
     },
-    "previousVersions": {
-      "title": "[개인정보 처리방침 변경 내역]",
-      "dateFormat": "{date}일 시행",
-      "policyTitle": "개인정보처리방침 {version}"
+    "revisionHistory": {
+      "label": "개인정보 처리방침 개정이력"
     }
   },
   "ethicalManagement": {

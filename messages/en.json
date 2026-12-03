@@ -326,6 +326,10 @@
   },
   "privacyPolicy": {
     "versions": {
+      "v10": {
+        "changeReason": "Addition of Provision of Personal Information to Third Parties for Reporting Cross-border Virtual Asset Transfers under the Foreign Exchange Transactions Act",
+        "title": "Privacy Policy v10"
+      },
       "v9": {
         "changeReason": "Change of Outsourced Service Provider for Personal Information Processing and Cross-border Transfer (CODE → VerifyVASP)",
         "title": "Privacy Policy v9"
@@ -494,6 +498,15 @@
       "legalProvision": {
         "title": "② Provision under Law",
         "description": "The Company may provide documents including users' personal information to courts, investigative agencies, the National Tax Service, and other authorities pursuant to orders of document submission or warrants issued under applicable laws and procedures."
+      },
+      "crossBorderReport": {
+        "title": "③ Reporting of Cross-border Virtual Asset Transfers under the Foreign Exchange Transactions Act",
+        "description": "Pursuant to the Foreign Exchange Transactions Act, when virtual assets are deposited from or withdrawn to foreign virtual asset service providers or personal wallets, the Company provides the following personal information to the Bank of Korea. In this case, information on the client's transaction counterparties (including individuals) may also be provided.",
+        "purpose": "Reporting of Cross-border Virtual Asset Transfers",
+        "recipient": "Bank of Korea (Foreign Exchange Information Concentration Agency)",
+        "information": "Name, Country, Residency Status, Virtual Asset Address, Transaction Date and Time, Type, Quantity, Unit Price, and Fees of Virtual Assets",
+        "legalBasis": "Foreign Exchange Transactions Act",
+        "note": "※ Information provided to the Bank of Korea may be used by relevant authorities, including the National Tax Service, the Korea Customs Service, the Financial Supervisory Service, and the Korea Financial Intelligence Unit, in accordance with applicable laws and regulations."
       }
     },
     "section4": {
@@ -672,10 +685,8 @@
       "effectiveDate": "(Effective Date) This Privacy Policy shall apply from {effectiveDate}.",
       "changeDetails": "Change Details: {changeReason}"
     },
-    "previousVersions": {
-      "title": "[Updates History of the Privacy Policy]",
-      "dateFormat": "Effective {date}",
-      "policyTitle": "Privacy Policy {version}"
+    "revisionHistory": {
+      "label": "Privacy Policy Revision History"
     }
   },
   "ethicalManagement": {
