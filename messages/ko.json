@@ -275,7 +275,7 @@
     },
     "assets": {
       "title": "다양한 자산을 지원합니다",
-      "description": "15개 이상의 메인넷에 발행된 자산을 보관하세요",
+      "description": "20개 이상의 메인넷에 발행된 자산을 보관하세요",
       "mainnets": {
         "more": "More Mainnets"
       },

@@ -4,15 +4,17 @@ import { useTranslations } from 'next-intl';
 import { useScrollAnimation } from '@/hooks/useScrollAnimation';
 import BitcoinIcon from '@/public/assets/icons/services_bitcoin.svg';
 import EthereumIcon from '@/public/assets/icons/services_ethereum.svg';
+import ArcIcon from '@/public/assets/icons/services_arc.svg';
 import BaseIcon from '@/public/assets/icons/services_base.svg';
 import SolanaIcon from '@/public/assets/icons/services_solana.svg';
 import Avalanche from '@/public/assets/icons/services_avalanche.svg';
 import BinanceSmartChainIcon from '@/public/assets/icons/services_binance.svg';
+import SuiIcon from '@/public/assets/icons/services_sui.svg';
 import PolygonIcon from '@/public/assets/icons/services_polygon.svg';
 import ArbitriumIcon from '@/public/assets/icons/services_arbitrum.svg';
 import KaiaIcon from '@/public/assets/icons/services_kaia.svg';
-import CoreIcon from '@/public/assets/icons/services_core.svg';
 import AptosIcon from '@/public/assets/icons/services_aptos.svg';
+import HyperliquidIcon from '@/public/assets/icons/services_hyperliquid.svg';
 import MoreMainnetsIcon from '@/public/assets/icons/services_mainnets.svg';
 
 const AssetsSection = () => {
@@ -22,15 +24,17 @@ const AssetsSection = () => {
   const mainnetAssets = [
     { icon: BitcoinIcon, name: 'Bitcoin' },
     { icon: EthereumIcon, name: 'Ethereum' },
-    { icon: BaseIcon, name: 'Base' },
+    { icon: ArcIcon, name: 'Arc' },
     { icon: SolanaIcon, name: 'Solana' },
-    { icon: BinanceSmartChainIcon, name: 'Binance Smart Chain' },
     { icon: Avalanche, name: 'Avalanche' },
+    { icon: BaseIcon, name: 'Base' },
+    { icon: KaiaIcon, name: 'Kaia' },
+    { icon: BinanceSmartChainIcon, name: 'BSC' },
+    { icon: SuiIcon, name: 'Sui' },
     { icon: AptosIcon, name: 'Aptos' },
     { icon: ArbitriumIcon, name: 'Arbitrum' },
     { icon: PolygonIcon, name: 'Polygon' },
-    { icon: KaiaIcon, name: 'Kaia' },
-    { icon: CoreIcon, name: 'Core' },
+    { icon: HyperliquidIcon, name: 'Hyperliquid' },
     { icon: MoreMainnetsIcon, name: t('mainnets.more') },
   ];
 
@@ -50,7 +54,7 @@ const AssetsSection = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 lg:gap-6 mb-3 lg:mb-8 [&>*:last-child_span]:text-gray-300">
+          <div className="grid grid-cols-2 lg:grid-cols-7 auto-rows-fr gap-3 lg:gap-6 mb-3 lg:mb-8 [&>*:last-child_span]:text-gray-300">
             {mainnetAssets.map((asset, index) => (
               <div
                 key={index}
