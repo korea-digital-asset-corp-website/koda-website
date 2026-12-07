@@ -2,12 +2,22 @@ export interface NewsItem {
   id: number;
   title: string;
   image?: string;
+  imageScale?: number;
   publisher: string;
   date: string;
   link: string;
 }
 
 export const newsData: NewsItem[] = [
+  {
+    id: 19,
+    title: 'KODA, 한국은행 외환전산망 연동 인프라 자체 구축',
+    image: '/assets/icons/koda.svg',
+    imageScale: 0.4709,
+    publisher: '디지털애셋',
+    date: '2026.12',
+    link: 'https://www.digitalasset.works/news/articleView.html?idxno=44787',
+  },
   {
     id: 18,
     title: 'KODA, 디지털자산 커스터디 보험 보장 한도 4000만달러로 확대',
