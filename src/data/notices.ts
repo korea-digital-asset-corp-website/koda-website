@@ -20,6 +20,11 @@ export const noticesData: Notice[] = [
     titleKey: 'accessSecurity.title',
     date: '2026.11.20',
   },
+  {
+    id: 4,
+    titleKey: 'aiQuantumSecurity.title',
+    date: '2026.12.10',
+  },
 ];
 
 export const getNoticeById = (id: number): Notice | undefined => {
