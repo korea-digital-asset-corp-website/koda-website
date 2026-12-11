@@ -1052,6 +1052,27 @@
     }
   },
   "modal": {
+    "aiQuantumSecurity": {
+      "title": "AI & Quantum Computing Security Trends and KODA Asset Protection",
+      "greeting": "Greetings from KODA, the most trusted digital asset partner for corporate and institutional clients.",
+      "intro": "Recent news regarding AI-driven hacking incidents and potential threats to cryptographic algorithms may raise concerns about the safety of your assets in custody. At KODA, we continuously strengthen and monitor our security infrastructure to securely safeguard and manage your digital assets.",
+      "trendsHeading": "1. Current Technology Trends and Security Assessment",
+      "trendsStatus": "Reports have recently circulated suggesting that advancements in AI could make it possible to derive a private key from a public key, even if the private key itself has not been leaked. However, with currently available technology, deriving a private key from a public key requires a prohibitively large amount of time and computational power. To date, there are no publicly confirmed cases in which AI has been used to derive a private key and compromise blockchain transaction signature schemes.",
+      "trendsOutlook": "That said, because advancements in AI and quantum computing could shorten the time required to break existing cryptographic algorithms, the blockchain community is accelerating its evaluation of new signature schemes—such as post-quantum cryptography (PQC)—to address these developments.",
+      "exposureHeading": "2. Wallet Public Key Exposure and Asset Custody Guidance",
+      "exposureRule": "A wallet's public key is revealed only when a withdrawal transaction is executed from that wallet. Accordingly, wallets with no prior withdrawal history have never revealed their public keys externally and are therefore not subject to the risk of private key derivation from a public key.",
+      "exposureAction": "If you have concerns regarding public key exposure for a wallet with prior withdrawal history, you may create a new wallet on the KODA platform and transfer your assets there so they are held without an exposed public key.",
+      "infraHeading": "3. KODA's Security Infrastructure and Ongoing Response",
+      "hsmLabel": "Dedicated HSM Management",
+      "hsmText": "KODA manages wallet private keys using dedicated Hardware Security Modules (HSMs) certified under U.S. federal security standards (FIPS 140-2/3), which are ready to support post-quantum cryptography (PQC).",
+      "auditLabel": "Independent External Verification",
+      "auditText": "Our secure private key and asset management framework has been independently verified through a SOC 1 Type 2 audit by Samil PwC.",
+      "monitoringLabel": "Continuous Monitoring",
+      "monitoringText": "We continuously monitor developments in AI and cryptographic technologies, as well as security response efforts across individual blockchain networks.",
+      "contact": "If you have any questions or need assistance with transferring your assets to a new wallet, please reply directly to this email.",
+      "closing": "We remain fully committed to safeguarding and managing your assets with the utmost care.",
+      "thanks": "Sincerely,\nKODA"
+    },
     "accessSecurity": {
       "title": "[Notice] Enhanced Access Security for KODA’s Client-Only Service",
       "greeting": "Greetings from KODA, the trusted digital asset partner for corporations and institutions.",
